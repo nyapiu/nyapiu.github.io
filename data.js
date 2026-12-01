@@ -374,8 +374,8 @@ services: [
       name: "rawumi.github.io",
       icon: "fa-feather",
       lang: "HTML",
-      stars: 0, forks: 0, size: "1.07 MiB", commits: 333,
-      updated: "2026-11-30T03:29:48Z",
+      stars: 0, forks: 0, size: "1.11 MiB", commits: 334,
+      updated: "2026-11-30T15:39:47Z",
       url: "https://github.com/rawumi/rawumi.github.io",
       desc: {
         en: "Source of this site: rawumi.github.io.",
