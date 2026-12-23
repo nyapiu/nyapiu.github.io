@@ -4,7 +4,7 @@ window.SITE_DATA = {
   git: {
     url: "https://github.com/nyapiu",
     login: "nyapiu",
-    stats: { stars: 3, forks: 1, repos: 32 }
+    stats: { stars: 3, forks: 1, repos: 40 }
   },
 
   services: [
@@ -16,11 +16,83 @@ window.SITE_DATA = {
 
   projects: [
     {
+      name: "UnRawHub",
+      icon: "fa-code",
+      lang: "Lua",
+      stars: 0, forks: 0, size: "79.00 KB", commits: 1,
+      updated: "2026-12-19T13:52:44Z",
+      url: "https://github.com/nyapiu/UnRawHub",
+      desc: { en: "rscript", ru: "rscript" }
+    },
+    {
+      name: "spawn-blocks",
+      icon: "fa-code",
+      lang: "Lua",
+      stars: 0, forks: 0, size: "8.00 KB", commits: 1,
+      updated: "2026-12-19T13:54:16Z",
+      url: "https://github.com/nyapiu/spawn-blocks",
+      desc: { en: "rscript", ru: "rscript" }
+    },
+    {
+      name: "sisyphus-script",
+      icon: "fa-code",
+      lang: "Lua",
+      stars: 0, forks: 0, size: "2.74 MiB", commits: 1,
+      updated: "2026-12-19T13:58:41Z",
+      url: "https://github.com/nyapiu/sisyphus-script",
+      desc: { en: "rscript", ru: "rscript" }
+    },
+    {
+      name: "quwy-tanks",
+      icon: "fa-code",
+      lang: "Lua",
+      stars: 0, forks: 0, size: "12.00 KB", commits: 1,
+      updated: "2026-12-19T13:55:08Z",
+      url: "https://github.com/nyapiu/quwy-tanks",
+      desc: { en: "rscript", ru: "rscript" }
+    },
+    {
+      name: "nixos-dots",
+      icon: "fa-code",
+      lang: "Nix",
+      stars: 0, forks: 0, size: "5.00 KB", commits: 3,
+      updated: "2026-12-22T11:37:12Z",
+      url: "https://github.com/nyapiu/nixos-dots",
+      desc: { en: "", ru: "" }
+    },
+    {
+      name: "MoltenGram-Desktop-flake",
+      icon: "fa-microchip",
+      lang: "C++",
+      stars: 0, forks: 0, size: "61.33 MiB", commits: 283,
+      updated: "2026-12-16T19:54:10Z",
+      url: "https://github.com/nyapiu/MoltenGram-Desktop-flake",
+      desc: { en: "MoltenGram-Desktop – Кросс-платформенный Telegram-клиент на базе exDesktop с Material Expressive дизайном, расширенной кастомизацией, лентой каналов, функциями AyuGram, плагинами и фишками MoltenGram", ru: "MoltenGram-Desktop – Кросс-платформенный Telegram-клиент на базе exDesktop с Material Expressive дизайном, расширенной кастомизацией, лентой каналов, функциями AyuGram, плагинами и фишками MoltenGram" }
+    },
+    {
+      name: "InPT",
+      icon: "fa-code",
+      lang: "Lua",
+      stars: 0, forks: 0, size: "2.66 MiB", commits: 4,
+      updated: "2026-12-23T10:09:24Z",
+      url: "https://github.com/nyapiu/InPT",
+      desc: { en: "rscript", ru: "rscript" }
+    },
+    {
+      name: "bluelockskibidiesp",
+      icon: "fa-code",
+      lang: "Lua",
+      stars: 0, forks: 0, size: "19.00 KB", commits: 1,
+      updated: "2026-12-19T13:55:41Z",
+      url: "https://github.com/nyapiu/bluelockskibidiesp",
+      desc: { en: "rscript", ru: "rscript" }
+    },
+    {
       name: "unilandc",
       icon: "fa-code",
       lang: "—",
-      stars: 0, forks: 0, size: "75.05 MiB", commits: 8238,
-      updated: "2026-10-30T08:06:37Z",
+      stars: 0, forks: 0, size: "183.00 KB", commits: 8,
+      updated: "2026-12-13T18:04:21Z",
       url: "https://github.com/nyapiu/unilandc",
       desc: { en: "", ru: "" }
     },
@@ -82,7 +154,7 @@ window.SITE_DATA = {
       name: "kadr",
       icon: "fa-mobile-screen-button",
       lang: "Kotlin",
-      stars: 2, forks: 0, size: "75.05 MiB", commits: 0,
+      stars: 2, forks: 0, size: "75.05 MiB", commits: 8238,
       updated: "2026-10-30T08:06:37Z",
       url: "https://github.com/nyapiu/kadr",
       desc: { en: "", ru: "" }
@@ -280,8 +352,8 @@ window.SITE_DATA = {
       name: "nyapiu.github.io",
       icon: "fa-feather",
       lang: "HTML",
-      stars: 0, forks: 0, size: "1.11 MiB", commits: 334,
-      updated: "2026-11-30T15:39:47Z",
+      stars: 0, forks: 0, size: "1.13 MiB", commits: 336,
+      updated: "2026-12-23T17:02:04Z",
       url: "https://github.com/nyapiu/nyapiu.github.io",
       desc: { en: "Source of this site: nyapiu.github.io.", ru: "Исходники этого сайта: nyapiu.github.io." }
     },
