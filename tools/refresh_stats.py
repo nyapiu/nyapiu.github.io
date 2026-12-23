@@ -5,7 +5,7 @@ import sys
 import urllib.request
 
 DATA_JS = sys.argv[1] if len(sys.argv) > 1 else 'data.js'
-GH_USER = 'rawumi'
+GH_USER = 'nyapiu'
 
 LANG_ICONS = {
     'python': 'fa-code', 'javascript': 'fa-code', 'typescript': 'fa-code', 'rust': 'fa-terminal',
@@ -20,7 +20,7 @@ def js_str(value):
 
 
 def new_project_block(r):
-    lang = r.get('language') or 'вЂ”'
+    lang = r.get('language') or '—'
     desc = (r.get('description') or '').strip()
     cc = commit_count(r['full_name'])
     return (
@@ -123,7 +123,7 @@ def main():
     m = re.search(r'topRepo: \{ name: "[^"]*", lang: "[^"]*", stars: \d+, url: "[^"]*" \}', src)
     if m:
         src = src[:m.start()] + ('topRepo: { name: "%s", lang: "%s", stars: %d, url: "%s" }' % (
-            top['name'], top.get('language') or 'вЂ”', top['stargazers_count'], top['html_url'])) + src[m.end():]
+            top['name'], top.get('language') or '—', top['stargazers_count'], top['html_url'])) + src[m.end():]
 
     known = set(n.lower() for n in names)
     for r in repos:

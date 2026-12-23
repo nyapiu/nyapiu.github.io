@@ -48,7 +48,7 @@ def main():
     ap.add_argument('--license', default='')
     ap.add_argument('--langs', default='')
     ap.add_argument('--bugs', default='')
-    ap.add_argument('--base-url', default='https://rawumi.github.io/packit')
+    ap.add_argument('--base-url', default='https://nyapiu.github.io/packit')
     ap.add_argument('--no-copy', action='store_true')
     a = ap.parse_args()
 

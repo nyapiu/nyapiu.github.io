@@ -2,17 +2,17 @@
   "repometa": {
     "rm_name": "rawumi repo",
     "rm_maintainer": "@rawumi",
-    "rm_url": "https://rawumi.github.io/packit/repomap.json",
+    "rm_url": "https://nyapiu.github.io/packit/repomap.json",
     "rm_mid": "0",
     "rm_rid": "cho_official",
     "rm_reports": "",
-    "rm_source": "https://github.com/rawumi/rawumi.github.io",
+    "rm_source": "https://github.com/nyapiu/nyapiu.github.io",
     "rm_telegram": "https://t.me/zoyuki_room",
     "rm_icon": "https://avatars.githubusercontent.com/u/303191525?v=4"
   },
   "repomap": {
-    "plugins": "https://rawumi.github.io/packit/plugins.json",
-    "icons": "https://rawumi.github.io/packit/icons.json"
+    "plugins": "https://nyapiu.github.io/packit/plugins.json",
+    "icons": "https://nyapiu.github.io/packit/icons.json"
   },
   "reasons": {
     "reasons": [
@@ -38,7 +38,7 @@
     "config": {
       "acc_id": 0,
       "acc_user": "rawumi",
-      "rules": "https://rawumi.github.io/packit/rules.md",
+      "rules": "https://nyapiu.github.io/packit/rules.md",
       "rules_name": "rawumi/packit rules",
       "json": true
     }

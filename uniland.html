@@ -1,82 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charSet="utf-8"/>
+<meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>uniland · rawumi</title>
 <meta name="description" content="a small friendly language for scripts."/>
+<meta name="theme-color" content="#d9d8d1"/>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
-<link rel="stylesheet" href="assets/jetbrains-mono.css?v=1795276803"/>
-<link rel="stylesheet" href="assets/fontawesome-subset.css?v=1795276803"/>
-<link rel="stylesheet" href="assets/style.css?v=1795276803"/>
-<link rel="stylesheet" href="assets/docs.css?v=1795276803"/>
-<link rel="stylesheet" href="assets/fx.css?v=1795276803"/>
-<link rel="stylesheet" href="assets/m3.css?v=1795276803"/>
+<link rel="stylesheet" href="assets/girocco.css"/>
 </head>
-<body>
-<div class="SideNav-module__W2m5EW__overlay" id="sideOverlay" aria-hidden="true"></div>
-<aside class="SideNav-module__W2m5EW__sideNav" id="sideNav">
-<nav class="SideNav-module__W2m5EW__navList" id="sideNavList"></nav>
-</aside>
-<div class="TopBar-module__hfKmSa__topBar">
-<div class="TopBar-module__hfKmSa__leftSlot">
-<div class="TopBar-module__hfKmSa__settingsBtnWrap">
-<button class="TopBar-module__hfKmSa__settingsBtn" id="navBtn" aria-label="Open navigation"><i class="fas fa-bars"></i></button>
-<span class="TopBar-module__hfKmSa__tooltip TopBar-module__hfKmSa__tooltipRight" data-i18n="navigation">Navigation</span>
-</div>
-</div>
-<nav class="TopBar-module__hfKmSa__breadcrumb" aria-label="breadcrumb">
-<span class="TopBar-module__hfKmSa__breadcrumbItem TopBar-module__hfKmSa__breadcrumbItemHidden"><a class="TopBar-module__hfKmSa__breadcrumbPrev" href="index.html" data-i18n="navHomeLabel">Home</a></span><span class="TopBar-module__hfKmSa__breadcrumbItem"><span class="TopBar-module__hfKmSa__breadcrumbSep">/</span><span class="TopBar-module__hfKmSa__breadcrumbCurrent" data-i18n="unilandOverview">Overview</span></span>
-</nav>
-<div class="TopBar-module__hfKmSa__rightControls">
-<div class="TopBar-module__hfKmSa__settingsBtnWrap">
-<button class="TopBar-module__hfKmSa__settingsBtn" id="settingsBtn" aria-label="Settings"><i class="fas fa-cog"></i></button>
-<span class="TopBar-module__hfKmSa__tooltip" id="settingsTooltip" data-i18n="preferences">Preferences</span>
-</div>
-<div class="TopBar-module__hfKmSa__popup" id="settingsPopup">
-<div class="TopBar-module__hfKmSa__popupSection">
-<div class="TopBar-module__hfKmSa__popupTitle" data-i18n="theme">Theme</div>
-<div class="TopBar-module__hfKmSa__optionRow">
-<button class="TopBar-module__hfKmSa__optionBtn js-theme-btn" data-theme="auto">Auto</button>
-<button class="TopBar-module__hfKmSa__optionBtn js-theme-btn" data-theme="light" aria-label="Light"><i class="fas fa-sun"></i></button>
-<button class="TopBar-module__hfKmSa__optionBtn js-theme-btn" data-theme="dark" aria-label="Dark"><i class="fas fa-moon"></i></button>
-</div>
-</div>
-<div class="TopBar-module__hfKmSa__popupSection">
-<div class="TopBar-module__hfKmSa__popupTitle" data-i18n="language">Language</div>
-<div class="TopBar-module__hfKmSa__optionRow">
-<button class="TopBar-module__hfKmSa__optionBtn js-lang-btn" data-lang="en">EN</button>
-<button class="TopBar-module__hfKmSa__optionBtn js-lang-btn" data-lang="ru">RU</button>
-</div>
-</div>
-<div class="TopBar-module__hfKmSa__popupSection">
-<div class="TopBar-module__hfKmSa__popupTitle" data-i18n="effects">Effects</div>
-<div class="TopBar-module__hfKmSa__optionRow">
-<div class="TopBar-module__hfKmSa__settingsBtnWrap">
-<button class="TopBar-module__hfKmSa__optionBtn" id="particlesBtn" type="button" aria-label="Click particles"><i class="fas fa-wand-magic-sparkles"></i></button>
-<span class="TopBar-module__hfKmSa__tooltip" data-i18n="particles">Click particles</span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="page-module__E0kJGG__container" data-page="uniland"><div class="page-module__bkK2cG__container">
-<main class="page-module__bkK2cG__main">
-<h1 class="jelly-drop">UniLand</h1>
-<p class="page-module__bkK2cG__description jelly-rise" data-i18n="unilandDesc"></p>
-<div class="page-module__bkK2cG__buttons jelly-rise">
-<a href="https://github.com/rawumi/uniland" class="page-module__bkK2cG__button" target="_blank" rel="noopener"><i class="fas fa-code-commit"></i><span data-i18n="btnRepo">Repository</span></a>
-<a href="uniland-doc.html" class="page-module__bkK2cG__button"><i class="fas fa-book"></i><span data-i18n="btnDocs">Documentation</span></a>
-<a href="uniland-examples.html" class="page-module__bkK2cG__button"><i class="fas fa-flask"></i><span data-i18n="btnExamples">Examples</span></a>
+<body id="top">
+<div class="page_header"><span class="banner-container"><a href="index.html">nyapiu.github.io</a><span class="slssep">&#160;/&#160;</span><span class="banner-page" data-ru="Обзор">Overview</span></span></div>
+<div class="page_nav"><span class="tab"><a href="index.html" data-ru="Главная">Home</a></span><span class="barsep">&#160;|&#160;</span><span class="tab"><a href="index.html#projects" data-ru="Проекты">Projects</a></span><span class="barsep">&#160;|&#160;</span><span class="tab"><a href="index.html#services" data-ru="Сервисы">Services</a></span><span class="barsep">&#160;|&#160;</span><span class="tab"><a href="index.html#contact" data-ru="Связь">Contact</a></span><span class="barsep">&#160;|&#160;</span><span class="tab"><a href="about.html" data-ru="Обо мне">About</a></span><span class="barsep">&#160;|&#160;</span><span class="tab"><a href="socials.html" data-ru="Соцсети">Socials</a></span><span class="barsep">&#160;|&#160;</span><span class="tab selected">UniLand</span><span class="lang-switch"><button type="button" class="js-lang-btn" data-lang="en">EN</button><span class="sep">&#160;/&#160;</span><button type="button" class="js-lang-btn" data-lang="ru">RU</button></span></div>
+<div class="page_nav"><span class="tab selected" data-ru="Обзор">Overview</span><span class="barsep">&#160;|&#160;</span><span class="tab"><a href="https://github.com/nyapiu/uniland" target="_blank" rel="noopener" data-ru="Репозиторий">Repository</a></span></div>
+<main class="main">
+<table class="projects_list">
+<tr id="metadata_desc"><td>description</td><td data-ru="Маленький дружелюбный язык для скриптов.">A small friendly language for scripts.</td></tr>
+<tr id="metadata_lang"><td>language</td><td>Python</td></tr>
+<tr id="metadata_homepage"><td>homepage URL</td><td><a href="https://github.com/nyapiu/uniland" target="_blank" rel="noopener">github.com/nyapiu/uniland</a></td></tr>
+<tr class="metadata_url"><td>URL</td><td>git clone https://github.com/nyapiu/uniland</td></tr>
+</table>
+<div class="title">readme</div>
+<div class="readme">
+<p data-ru="Маленький дружелюбный язык для скриптов: автоматизация, утилиты, файлы, JSON и HTTP, простые консольные и оконные программы. Синтаксис похож на JavaScript, но проще — а прямо в код можно вставлять Python.">A small friendly language for scripts: automation, utilities, files, JSON and HTTP, simple console and window programs. Syntax close to JavaScript, but simpler — and you can inline Python right in the code.</p>
+<h2 data-ru="Быстрый старт">Quick start</h2>
+<pre><code>git clone https://github.com/nyapiu/uniland
+cd uniland
+pip install -e .
+uniland run script.uni</code></pre>
+<p class="center_links"><a href="https://github.com/nyapiu/uniland" target="_blank" rel="noopener" data-ru="Репозиторий">Repository</a></p>
 </div>
 </main>
-<footer class="page-module__iRtBbG__footer">
-<p id="animated-text"><span data-i18n="endOfPage">End of page</span><span aria-hidden="true" style="display:inline-flex"><span class="animated-dot" style="animation-delay:0s">.</span><span class="animated-dot" style="animation-delay:0.2s">.</span><span class="animated-dot" style="animation-delay:0.4s">.</span></span></p>
-</footer>
-</div>
-<script src="data.js?v=1795276803"></script>
-<script src="app.js?v=1795276803"></script>
-<script src="assets/fx.js?v=1795276803"></script>
+<div class="page_footer"><div class="page_footer_text">rawumi · <span id="year">2026</span> — <a href="#top" data-ru="Наверх">Back to top</a></div></div>
+<script src="data.js"></script>
+<script src="js/util.js"></script>
+<script src="js/lang.js"></script>
+<script src="js/time.js"></script>
+<script src="js/github.js"></script>
+<script src="js/projects.js"></script>
+<script src="js/tables.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>

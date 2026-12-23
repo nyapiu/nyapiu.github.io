@@ -1,74 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charSet="utf-8"/>
+<meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>@rawumi</title>
 <meta name="description" content="rawumi — projects, services and links."/>
-<meta name="theme-color" content="#0f0f0f" media="(prefers-color-scheme: dark)"/>
-<meta name="theme-color" content="#f4f4f4" media="(prefers-color-scheme: light)"/>
+<meta name="theme-color" content="#d9d8d1"/>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
-<link rel="stylesheet" href="assets/jetbrains-mono.css?v=1795276804"/>
-<link rel="stylesheet" href="assets/fontawesome-subset.css?v=1795276804"/>
-<link rel="stylesheet" href="assets/fx.css?v=1795276804"/>
-<link rel="stylesheet" href="assets/m3.css?v=1795276804"/>
+<link rel="stylesheet" href="assets/girocco.css"/>
 </head>
 <body id="top">
-
-<canvas class="rain" id="rain" aria-hidden="true"></canvas>
-
-<header class="site-head">
-<div class="wrap head-inner">
-<a class="brand" href="index.html">rawumi</a>
-<nav class="head-links" id="siteNav" aria-label="Sections"></nav>
-<div class="head-actions">
-<button class="icon-btn" id="matrixBtn" type="button" aria-pressed="true" aria-label="Matrix rain" title="Matrix rain"><span class="mono">01</span></button>
-<button class="icon-btn" id="particlesBtn" type="button" aria-pressed="true" aria-label="Click particles" title="Click particles"><i class="fas fa-wand-magic-sparkles"></i></button>
-<button class="icon-btn" id="themeBtn" type="button" aria-label="Theme" title="Theme"><i class="fas fa-moon"></i></button>
-<div class="lang" id="langSeg" role="group" aria-label="Language">
-<button type="button" data-lang="en">EN</button>
-<button type="button" data-lang="ru">RU</button>
+<div class="page_header"><span class="banner-container"><a href="index.html">nyapiu.github.io</a><span class="slssep">&#160;/&#160;</span><span class="banner-page" data-ru="Главная">Home</span></span></div>
+<div class="page_nav"><span class="tab selected" data-ru="Главная">Home</span><span class="barsep">&#160;|&#160;</span><span class="tab"><a href="#projects" data-ru="Проекты">Projects</a></span><span class="barsep">&#160;|&#160;</span><span class="tab"><a href="#services" data-ru="Сервисы">Services</a></span><span class="barsep">&#160;|&#160;</span><span class="tab"><a href="#contact" data-ru="Связь">Contact</a></span><span class="barsep">&#160;|&#160;</span><span class="tab"><a href="about.html" data-ru="Обо мне">About</a></span><span class="barsep">&#160;|&#160;</span><span class="tab"><a href="socials.html" data-ru="Соцсети">Socials</a></span><span class="barsep">&#160;|&#160;</span><span class="tab"><a href="uniland.html">UniLand</a></span><span class="lang-switch"><button type="button" class="js-lang-btn" data-lang="en">EN</button><span class="sep">&#160;/&#160;</span><button type="button" class="js-lang-btn" data-lang="ru">RU</button></span></div>
+<main class="main">
+<div class="index_include">
+<div class="notice" data-ru="Репозитории живут на GitHub. Эта страница — статичный индекс в стиле repo.or.cz; звёзды, форки и коммиты подтягиваются из API GitHub.">Repositories live on GitHub. This page is a static index styled after repo.or.cz; stars, forks and commit counts come from the GitHub API.</div>
+<p><strong>rawumi</strong> — <span data-ru="Пишу открытые проекты: терминальные утилиты, маленькие языки и local-first системы. В основном Linux/CLI, иногда Android и веб.">I write open-source projects: terminal utilities, small languages and local-first systems. Mostly Linux/CLI, sometimes Android and web.</span></p>
+<p class="hero_meta" id="heroMeta"></p>
+<p class="center_links">
+<a href="#projects" data-ru="Проекты">Projects</a> |
+<a href="#services" data-ru="Сервисы">Services</a> |
+<a href="#contact" data-ru="Связь">Contact</a> |
+<a href="about.html" data-ru="Обо мне">About</a> |
+<a href="socials.html" data-ru="Соцсети">Socials</a> |
+<a href="uniland.html">UniLand</a>
+</p>
+<div class="forkinfo">
+<span data-ru="Как забрать проект? Просто">How to grab a project? Simply</span> <code>git clone https://github.com/nyapiu/&lt;project&gt;.git</code>.<br/>
+<span data-ru="Потом повторяй git pull, чтобы обновиться до последней версии.">Then run git pull to update to the latest version.</span>
 </div>
 </div>
+
+<div class="projsearch">
+<form id="projSearchForm" role="search">
+<input type="text" id="projSearch" name="q" size="60" autocomplete="off" title="Search project by name and description" data-ru-title="Поиск проекта по имени и описанию"/>
+<span title="Extended regular expression" data-ru-title="Расширенное регулярное выражение"><label><input type="checkbox" id="projSearchRe"/>re</label></span>
+<button type="submit" data-ru="Найти">Search</button>
+</form>
+<span class="projectlist_link"><a href="#projects" id="listAllLink" data-ru="Список всех проектов">List all projects</a></span>
 </div>
-</header>
+<div id="htmltagcloud"></div>
+<div class="stale_info" id="snapshotNote" data-ru="Звёзды и форки подтягиваются из API GitHub в реальном времени.">Stars and forks are live from the GitHub API.</div>
 
-<main class="wrap">
-<section class="hero">
-<h1 class="hero-title" id="heroHandle">rawumi</h1>
-<p class="hero-lead" id="heroTagline"></p>
-<p class="hero-meta mono" id="heroMeta"></p>
-</section>
-
-<section class="sec" id="projects">
-<h2 class="sec-title"><span class="idx mono">01</span><span data-i18n="projectsTitle">Projects</span></h2>
-<ul class="rows" id="projectsGrid"></ul>
+<div class="title" id="projects"><span data-ru="Проекты">Projects</span></div>
+<div class="list_head" id="sortBar"></div>
+<table class="project_list" id="projectTable">
+<tr class="dark">
+<th data-ru="Проект">Project</th>
+<th data-ru="Описание">Description</th>
+<th class="col-lang" data-ru="Язык">Language</th>
+<th class="col-stars" data-ru="Звёзды">Stars</th>
+<th class="col-commits" data-ru="Коммиты">Commits</th>
+<th data-ru="Последнее изменение">Last change</th>
+</tr>
+<tbody id="projectsGrid"></tbody>
+</table>
 <div class="more" id="viewMoreWrap"></div>
-</section>
 
-<section class="sec" id="services">
-<h2 class="sec-title"><span class="idx mono">02</span><span data-i18n="servicesTitle">Services</span></h2>
-<ul class="rows" id="servicesGrid"></ul>
-</section>
+<div class="title" id="services"><span data-ru="Сервисы (неактивные)">Services (inactive)</span></div>
+<table class="project_list" id="servicesTable">
+<tr class="dark">
+<th data-ru="Сервис">Service</th>
+<th data-ru="Описание">Description</th>
+<th class="col-lang" data-ru="Хост">Host</th>
+</tr>
+<tbody id="servicesGrid"></tbody>
+</table>
 
-<section class="sec" id="contact">
-<h2 class="sec-title"><span class="idx mono">03</span><span data-i18n="contactTitle">Contact</span></h2>
-<ul class="rows" id="contactGrid"></ul>
-</section>
+<div class="title" id="contact"><span data-ru="Связь">Contact</span></div>
+<table class="project_list" id="contactTable">
+<tr class="dark">
+<th data-ru="Имя">Name</th>
+<th data-ru="Значение">Value</th>
+<th class="col-lang" data-ru="Ссылка">Link</th>
+</tr>
+<tbody id="contactGrid"></tbody>
+</table>
 </main>
-
-<footer class="foot">
-<div class="wrap foot-inner">
-<span class="mono">rawumi · <span id="year">2026</span></span>
-<a class="mono foot-up" href="#top"><span data-i18n="backTop">Back to top</span> ↑</a>
-</div>
-</footer>
-
-<nav class="dock" id="dock" aria-label="Sections"></nav>
-
-<script src="data.js?v=1795276804"></script>
-<script src="app.js?v=1795276804"></script>
-<script src="assets/fx.js?v=1795276804"></script>
-<script type="module" src="assets/matrix-boot.js?v=1795276804"></script>
+<div class="page_footer"><div class="page_footer_text">rawumi · <span id="year">2026</span> — <a href="#top" data-ru="Наверх">Back to top</a></div></div>
+<script src="data.js"></script>
+<script src="js/util.js"></script>
+<script src="js/lang.js"></script>
+<script src="js/time.js"></script>
+<script src="js/github.js"></script>
+<script src="js/projects.js"></script>
+<script src="js/tables.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
