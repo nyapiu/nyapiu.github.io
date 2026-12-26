@@ -4,7 +4,7 @@ window.SITE_DATA = {
   git: {
     url: "https://github.com/nyapiu",
     login: "nyapiu",
-    stats: { stars: 3, forks: 1, repos: 40 }
+    stats: { stars: 3, forks: 1, repos: 42 }
   },
 
   services: [
@@ -15,6 +15,24 @@ window.SITE_DATA = {
   ],
 
   projects: [
+    {
+      name: "rumax",
+      icon: "fa-code",
+      lang: "—",
+      stars: 0, forks: 0, size: "225.00 KB", commits: 97,
+      updated: "2026-12-25T16:37:50Z",
+      url: "https://github.com/nyapiu/rumax",
+      desc: { en: "Асинхронная Rust-библиотека для внутреннего API мессенджера Max", ru: "Асинхронная Rust-библиотека для внутреннего API мессенджера Max" }
+    },
+    {
+      name: "maxplus",
+      icon: "fa-code",
+      lang: "Svelte",
+      stars: 0, forks: 0, size: "7.33 MiB", commits: 465,
+      updated: "2026-12-26T08:35:49Z",
+      url: "https://github.com/nyapiu/maxplus",
+      desc: { en: "Неофициальный клиент Max (Макс) для Android, iOS, Windows, Linux", ru: "Неофициальный клиент Max (Макс) для Android, iOS, Windows, Linux" }
+    },
     {
       name: "UnRawHub",
       icon: "fa-code",
@@ -352,8 +370,8 @@ window.SITE_DATA = {
       name: "nyapiu.github.io",
       icon: "fa-feather",
       lang: "HTML",
-      stars: 0, forks: 0, size: "1.15 MiB", commits: 342,
-      updated: "2026-12-25T21:58:31Z",
+      stars: 0, forks: 0, size: "1.15 MiB", commits: 343,
+      updated: "2026-12-26T02:24:05Z",
       url: "https://github.com/nyapiu/nyapiu.github.io",
       desc: { en: "Source of this site: nyapiu.github.io.", ru: "Исходники этого сайта: nyapiu.github.io." }
     },
